@@ -184,9 +184,22 @@ export default function GrandFooterSlide({ onOpenBooking, jumpToStage }) {
 
         {/* BOTTOM STRIP: Clean Copyright */}
         <div className="pt-3 border-t border-[#D6C5AD]/60 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs font-sans text-stone-600">
-          <p>
-            © {new Date().getFullYear()} The Radiant Hotel & Resort. Gorakhpur Landmark. All rights reserved.
-          </p>
+          <div className="flex flex-col sm:flex-row items-center gap-1 sm:gap-3 text-center sm:text-left">
+            <p>
+              © {new Date().getFullYear()} The Radiant Hotel & Resort. Gorakhpur Landmark. All rights reserved.
+            </p>
+            <span className="hidden sm:inline text-[#D6C5AD]" aria-hidden="true">
+              •
+            </span>
+            <a
+              href="https://web.vardha.live"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-forest-950 underline decoration-[#8C6D37] underline-offset-4 hover:text-[#8C6D37] transition-colors"
+            >
+              Designed and Developed by Vardha Links
+            </a>
+          </div>
           <span className="text-[#8C6D37] text-[11px] font-serif italic">
             Where Regal Dignity Meets Untamed Luxury
           </span>
