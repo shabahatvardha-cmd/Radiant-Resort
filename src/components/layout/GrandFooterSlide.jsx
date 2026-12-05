@@ -195,9 +195,12 @@ export default function GrandFooterSlide({ onOpenBooking, jumpToStage }) {
               href="https://web.vardha.live"
               target="_blank"
               rel="noopener noreferrer"
-              className="font-semibold text-forest-950 underline decoration-[#8C6D37] underline-offset-4 hover:text-[#8C6D37] transition-colors"
+              className="group text-stone-600 underline decoration-[#8C6D37]/70 underline-offset-4 hover:text-forest-950 transition-colors"
             >
-              Designed and Developed by Vardha Links
+              Designed and Developed by{' '}
+              <span className="font-bold text-forest-950 group-hover:text-[#8C6D37] transition-colors">
+                Vardha Technologies
+              </span>
             </a>
           </div>
           <span className="text-[#8C6D37] text-[11px] font-serif italic">
